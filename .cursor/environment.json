@@ -1,0 +1,4 @@
+{
+  "name": "Signal acquisition serial monitor",
+  "install": "bash .cursor/install.sh"
+}
